@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+}
+select {
+  border: 2px solid #dddddd;
+  background: #ffff;
+  transition: 0.4s;
+}
+
+select:hover,
+select:focus {
+  background: #dddddd;
+}
+select option {
+  background-color: #fff; /* background color (works in most browsers) */
+  font-size: 14px;   
+}
